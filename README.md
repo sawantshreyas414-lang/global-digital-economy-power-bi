@@ -48,4 +48,3 @@ The supplied `azure_devops_work_items.csv` can be used as a starter backlog. It 
 ## Source
 
 World Bank Indicators API v2. The retrieval script retains raw API responses and produces a reproducible manifest. Values may be revised by the source agency; the dashboard should display the retrieval date and latest available year. CBDC or digital-payments readiness can be discussed as one optional use case, rather than the report's sole purpose.
-

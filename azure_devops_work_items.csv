@@ -1,0 +1,11 @@
+Work Item Type,Title,Description,Priority,Tags
+Epic,Global Digital Economy Analytics,Deliver a governed Power BI market-intelligence product,1,"Power BI;Analytics"
+Feature,Reproducible data ingestion,Download and retain official World Bank API data with a refresh manifest,1,"Data Engineering;API"
+User Story,Build star schema,Create country indicator and date dimensions with one-to-many relationships,1,"Semantic Model"
+User Story,Create executive overview,Show latest KPIs trends market ranking and interactive filters,1,"Dashboard;UX"
+User Story,Develop advanced DAX,Implement latest-value YoY CAGR ranking normalisation and segmentation measures,1,"DAX"
+User Story,Add DAX regression queries,Validate rankings trends and data-coverage exceptions in DAX Query View,2,"Testing;DAX"
+User Story,Automate quality gates,Run referential-integrity and coverage checks in Azure Pipelines,1,"Azure DevOps;CI"
+Task,Configure service principal,Store tenant client and workspace identifiers in a secured variable group,2,"Deployment;Security"
+Task,Add production deployment stage,Deploy only after validation and manual approval,2,"CD;Power BI"
+Bug,Investigate missing indicator years,Document source gaps and prevent misleading latest-year comparisons,2,"Data Quality"

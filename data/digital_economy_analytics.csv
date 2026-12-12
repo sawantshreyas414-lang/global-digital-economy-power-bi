@@ -1,0 +1,747 @@
+CountryCode,CountryName,Region,IndicatorCode,IndicatorName,Unit,Category,ReadinessWeight,Year,YearDate,Value
+BRA,Brazil,South America,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2010,2010-01-01,98.6
+BRA,Brazil,South America,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2011,2011-01-01,99.3
+BRA,Brazil,South America,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2012,2012-01-01,99.5
+BRA,Brazil,South America,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2013,2013-01-01,99.6
+BRA,Brazil,South America,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2014,2014-01-01,99.7
+BRA,Brazil,South America,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2015,2015-01-01,99.7
+BRA,Brazil,South America,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2016,2016-01-01,99.7
+BRA,Brazil,South America,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2017,2017-01-01,99.8
+BRA,Brazil,South America,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2018,2018-01-01,99.7
+BRA,Brazil,South America,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2019,2019-01-01,99.8
+BRA,Brazil,South America,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2020,2020-01-01,99.7
+BRA,Brazil,South America,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2021,2021-01-01,99.5
+BRA,Brazil,South America,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2022,2022-01-01,100.0
+BRA,Brazil,South America,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2023,2023-01-01,99.8
+BRA,Brazil,South America,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2024,2024-01-01,99.8
+BRA,Brazil,South America,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2010,2010-01-01,18.834013
+BRA,Brazil,South America,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2011,2011-01-01,19.383757
+BRA,Brazil,South America,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2012,2012-01-01,20.636945
+BRA,Brazil,South America,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2013,2013-01-01,20.777034
+BRA,Brazil,South America,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2014,2014-01-01,21.504541
+BRA,Brazil,South America,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2015,2015-01-01,21.136034
+BRA,Brazil,South America,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2016,2016-01-01,20.623672
+BRA,Brazil,South America,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2017,2017-01-01,19.800342
+BRA,Brazil,South America,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2018,2018-01-01,19.29325
+BRA,Brazil,South America,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2019,2019-01-01,19.038782
+BRA,Brazil,South America,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2020,2020-01-01,18.307255
+BRA,Brazil,South America,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2021,2021-01-01,17.551932
+BRA,Brazil,South America,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2022,2022-01-01,16.912833
+BRA,Brazil,South America,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2023,2023-01-01,16.394179
+BRA,Brazil,South America,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2024,2024-01-01,15.829486
+BRA,Brazil,South America,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2010,2010-01-01,5.038727
+BRA,Brazil,South America,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2011,2011-01-01,6.63645
+BRA,Brazil,South America,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2012,2012-01-01,5.403499
+BRA,Brazil,South America,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2013,2013-01-01,6.204311
+BRA,Brazil,South America,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2014,2014-01-01,6.32904
+BRA,Brazil,South America,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2015,2015-01-01,9.029901
+BRA,Brazil,South America,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2016,2016-01-01,8.739144
+BRA,Brazil,South America,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2017,2017-01-01,3.446373
+BRA,Brazil,South America,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2018,2018-01-01,3.66485
+BRA,Brazil,South America,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2019,2019-01-01,3.732976
+BRA,Brazil,South America,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2020,2020-01-01,3.211768
+BRA,Brazil,South America,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2021,2021-01-01,8.30166
+BRA,Brazil,South America,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2022,2022-01-01,9.280106
+BRA,Brazil,South America,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2023,2023-01-01,4.593563
+BRA,Brazil,South America,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2024,2024-01-01,4.367464
+BRA,Brazil,South America,FX.OWN.TOTL.ZS,Account ownership,% age 15+,Financial inclusion,0.2,2011,2011-01-01,55.860385
+BRA,Brazil,South America,FX.OWN.TOTL.ZS,Account ownership,% age 15+,Financial inclusion,0.2,2014,2014-01-01,68.123159
+BRA,Brazil,South America,FX.OWN.TOTL.ZS,Account ownership,% age 15+,Financial inclusion,0.2,2017,2017-01-01,70.043948
+BRA,Brazil,South America,FX.OWN.TOTL.ZS,Account ownership,% age 15+,Financial inclusion,0.2,2021,2021-01-01,84.035746
+BRA,Brazil,South America,FX.OWN.TOTL.ZS,Account ownership,% age 15+,Financial inclusion,0.2,2024,2024-01-01,86.381178
+BRA,Brazil,South America,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2010,2010-01-01,28.543856
+BRA,Brazil,South America,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2011,2011-01-01,44.59642
+BRA,Brazil,South America,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2012,2012-01-01,71.410391
+BRA,Brazil,South America,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2013,2013-01-01,87.949162
+BRA,Brazil,South America,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2014,2014-01-01,113.841545
+BRA,Brazil,South America,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2015,2015-01-01,161.164816
+BRA,Brazil,South America,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2016,2016-01-01,415.986539
+BRA,Brazil,South America,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2017,2017-01-01,1605.825442
+BRA,Brazil,South America,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2018,2018-01-01,2069.602002
+BRA,Brazil,South America,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2019,2019-01-01,2788.396135
+BRA,Brazil,South America,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2020,2020-01-01,3144.868935
+BRA,Brazil,South America,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2021,2021-01-01,3546.590109
+BRA,Brazil,South America,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2022,2022-01-01,4685.092464
+BRA,Brazil,South America,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2023,2023-01-01,5628.662957
+BRA,Brazil,South America,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2024,2024-01-01,6941.17408
+BRA,Brazil,South America,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2010,2010-01-01,40.65
+BRA,Brazil,South America,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2011,2011-01-01,45.69
+BRA,Brazil,South America,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2012,2012-01-01,48.56
+BRA,Brazil,South America,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2013,2013-01-01,51.04
+BRA,Brazil,South America,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2014,2014-01-01,54.551002
+BRA,Brazil,South America,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2015,2015-01-01,58.327952
+BRA,Brazil,South America,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2016,2016-01-01,60.87254
+BRA,Brazil,South America,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2017,2017-01-01,67.471285
+BRA,Brazil,South America,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2018,2018-01-01,70.434283
+BRA,Brazil,South America,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2019,2019-01-01,73.91244
+BRA,Brazil,South America,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2020,2020-01-01,81.342694
+BRA,Brazil,South America,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2021,2021-01-01,80.689893
+BRA,Brazil,South America,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2022,2022-01-01,80.527751
+BRA,Brazil,South America,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2023,2023-01-01,84.150602
+BRA,Brazil,South America,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2024,2024-01-01,84.463472
+BRA,Brazil,South America,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2010,2010-01-01,11403.282128
+BRA,Brazil,South America,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2011,2011-01-01,13396.624356
+BRA,Brazil,South America,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2012,2012-01-01,12521.721352
+BRA,Brazil,South America,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2013,2013-01-01,12458.891214
+BRA,Brazil,South America,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2014,2014-01-01,12274.993969
+BRA,Brazil,South America,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2015,2015-01-01,8936.196617
+BRA,Brazil,South America,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2016,2016-01-01,8836.286527
+BRA,Brazil,South America,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2017,2017-01-01,10080.509282
+BRA,Brazil,South America,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2018,2018-01-01,9300.661649
+BRA,Brazil,South America,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2019,2019-01-01,9029.833267
+BRA,Brazil,South America,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2020,2020-01-01,7074.193783
+BRA,Brazil,South America,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2021,2021-01-01,7972.53665
+BRA,Brazil,South America,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2022,2022-01-01,9281.333344
+BRA,Brazil,South America,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2023,2023-01-01,10377.589279
+BRA,Brazil,South America,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2024,2024-01-01,10310.548697
+CHN,China,Asia,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2010,2010-01-01,99.7
+CHN,China,Asia,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2011,2011-01-01,99.9
+CHN,China,Asia,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2012,2012-01-01,99.9
+CHN,China,Asia,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2013,2013-01-01,100.0
+CHN,China,Asia,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2014,2014-01-01,100.0
+CHN,China,Asia,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2015,2015-01-01,100.0
+CHN,China,Asia,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2016,2016-01-01,100.0
+CHN,China,Asia,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2017,2017-01-01,100.0
+CHN,China,Asia,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2018,2018-01-01,100.0
+CHN,China,Asia,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2019,2019-01-01,100.0
+CHN,China,Asia,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2020,2020-01-01,100.0
+CHN,China,Asia,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2021,2021-01-01,100.0
+CHN,China,Asia,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2022,2022-01-01,100.0
+CHN,China,Asia,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2023,2023-01-01,100.0
+CHN,China,Asia,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2024,2024-01-01,100.0
+CHN,China,Asia,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2012,2012-01-01,7.733216
+CHN,China,Asia,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2013,2013-01-01,7.803943
+CHN,China,Asia,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2014,2014-01-01,8.033171
+CHN,China,Asia,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2015,2015-01-01,8.505936
+CHN,China,Asia,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2016,2016-01-01,8.789525
+CHN,China,Asia,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2017,2017-01-01,8.794474
+CHN,China,Asia,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2018,2018-01-01,8.861389
+CHN,China,Asia,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2019,2019-01-01,8.840359
+CHN,China,Asia,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2020,2020-01-01,8.763631
+CHN,China,Asia,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2021,2021-01-01,8.768592
+CHN,China,Asia,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2022,2022-01-01,8.784714
+CHN,China,Asia,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2023,2023-01-01,8.753962
+CHN,China,Asia,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2024,2024-01-01,8.716451
+CHN,China,Asia,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2010,2010-01-01,3.175325
+CHN,China,Asia,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2011,2011-01-01,5.553899
+CHN,China,Asia,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2012,2012-01-01,2.619524
+CHN,China,Asia,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2013,2013-01-01,2.62105
+CHN,China,Asia,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2014,2014-01-01,1.921642
+CHN,China,Asia,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2015,2015-01-01,1.437024
+CHN,China,Asia,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2016,2016-01-01,2.000002
+CHN,China,Asia,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2017,2017-01-01,1.593136
+CHN,China,Asia,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2018,2018-01-01,2.07479
+CHN,China,Asia,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2019,2019-01-01,2.899234
+CHN,China,Asia,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2020,2020-01-01,2.419422
+CHN,China,Asia,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2021,2021-01-01,0.981015
+CHN,China,Asia,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2022,2022-01-01,1.973576
+CHN,China,Asia,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2023,2023-01-01,0.234837
+CHN,China,Asia,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2024,2024-01-01,0.218129
+CHN,China,Asia,FX.OWN.TOTL.ZS,Account ownership,% age 15+,Financial inclusion,0.2,2011,2011-01-01,63.817313
+CHN,China,Asia,FX.OWN.TOTL.ZS,Account ownership,% age 15+,Financial inclusion,0.2,2014,2014-01-01,78.965261
+CHN,China,Asia,FX.OWN.TOTL.ZS,Account ownership,% age 15+,Financial inclusion,0.2,2017,2017-01-01,79.531341
+CHN,China,Asia,FX.OWN.TOTL.ZS,Account ownership,% age 15+,Financial inclusion,0.2,2021,2021-01-01,88.709022
+CHN,China,Asia,FX.OWN.TOTL.ZS,Account ownership,% age 15+,Financial inclusion,0.2,2024,2024-01-01,89.383032
+CHN,China,Asia,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2010,2010-01-01,1.199069
+CHN,China,Asia,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2011,2011-01-01,1.956083
+CHN,China,Asia,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2012,2012-01-01,3.766089
+CHN,China,Asia,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2013,2013-01-01,5.134092
+CHN,China,Asia,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2014,2014-01-01,9.705072
+CHN,China,Asia,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2015,2015-01-01,19.559231
+CHN,China,Asia,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2016,2016-01-01,47.596538
+CHN,China,Asia,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2017,2017-01-01,207.649252
+CHN,China,Asia,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2018,2018-01-01,443.512789
+CHN,China,Asia,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2019,2019-01-01,729.738696
+CHN,China,Asia,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2020,2020-01-01,948.458649
+CHN,China,Asia,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2021,2021-01-01,1083.911326
+CHN,China,Asia,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2022,2022-01-01,1317.312656
+CHN,China,Asia,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2023,2023-01-01,1508.370962
+CHN,China,Asia,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2024,2024-01-01,1413.321031
+CHN,China,Asia,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2010,2010-01-01,34.3
+CHN,China,Asia,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2011,2011-01-01,38.3
+CHN,China,Asia,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2012,2012-01-01,42.300098
+CHN,China,Asia,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2013,2013-01-01,45.799999
+CHN,China,Asia,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2014,2014-01-01,47.900002
+CHN,China,Asia,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2015,2015-01-01,50.299999
+CHN,China,Asia,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2016,2016-01-01,53.2
+CHN,China,Asia,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2017,2017-01-01,54.3
+CHN,China,Asia,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2018,2018-01-01,65.358398
+CHN,China,Asia,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2019,2019-01-01,64.080881
+CHN,China,Asia,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2020,2020-01-01,70.05276
+CHN,China,Asia,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2021,2021-01-01,73.053235
+CHN,China,Asia,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2022,2022-01-01,75.611316
+CHN,China,Asia,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2023,2023-01-01,90.6
+CHN,China,Asia,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2024,2024-01-01,92.0
+CHN,China,Asia,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2010,2010-01-01,4629.245517
+CHN,China,Asia,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2011,2011-01-01,5703.76028
+CHN,China,Asia,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2012,2012-01-01,6405.057424
+CHN,China,Asia,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2013,2013-01-01,7147.035186
+CHN,China,Asia,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2014,2014-01-01,7781.065975
+CHN,China,Asia,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2015,2015-01-01,8175.332851
+CHN,China,Asia,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2016,2016-01-01,8254.868593
+CHN,China,Asia,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2017,2017-01-01,8979.676527
+CHN,China,Asia,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2018,2018-01-01,10085.663815
+CHN,China,Asia,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2019,2019-01-01,10342.900952
+CHN,China,Asia,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2020,2020-01-01,10627.463799
+CHN,China,Asia,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2021,2021-01-01,12887.435724
+CHN,China,Asia,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2022,2022-01-01,12970.605641
+CHN,China,Asia,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2023,2023-01-01,12951.17824
+CHN,China,Asia,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2024,2024-01-01,13293.116227
+DEU,Germany,Europe,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2010,2010-01-01,100.0
+DEU,Germany,Europe,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2011,2011-01-01,100.0
+DEU,Germany,Europe,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2012,2012-01-01,100.0
+DEU,Germany,Europe,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2013,2013-01-01,100.0
+DEU,Germany,Europe,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2014,2014-01-01,100.0
+DEU,Germany,Europe,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2015,2015-01-01,100.0
+DEU,Germany,Europe,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2016,2016-01-01,100.0
+DEU,Germany,Europe,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2017,2017-01-01,100.0
+DEU,Germany,Europe,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2018,2018-01-01,100.0
+DEU,Germany,Europe,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2019,2019-01-01,100.0
+DEU,Germany,Europe,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2020,2020-01-01,100.0
+DEU,Germany,Europe,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2021,2021-01-01,100.0
+DEU,Germany,Europe,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2022,2022-01-01,100.0
+DEU,Germany,Europe,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2023,2023-01-01,100.0
+DEU,Germany,Europe,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2024,2024-01-01,100.0
+DEU,Germany,Europe,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2010,2010-01-01,15.736042
+DEU,Germany,Europe,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2011,2011-01-01,15.868959
+DEU,Germany,Europe,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2012,2012-01-01,14.188264
+DEU,Germany,Europe,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2013,2013-01-01,14.891218
+DEU,Germany,Europe,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2014,2014-01-01,14.552756
+DEU,Germany,Europe,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2015,2015-01-01,14.061498
+DEU,Germany,Europe,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2016,2016-01-01,13.54826
+DEU,Germany,Europe,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2017,2017-01-01,12.954709
+DEU,Germany,Europe,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2018,2018-01-01,11.162186
+DEU,Germany,Europe,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2019,2019-01-01,10.956184
+DEU,Germany,Europe,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2020,2020-01-01,9.356285
+DEU,Germany,Europe,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2021,2021-01-01,7.604617
+DEU,Germany,Europe,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2022,2022-01-01,7.022498
+DEU,Germany,Europe,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2023,2023-01-01,6.662375
+DEU,Germany,Europe,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2010,2010-01-01,1.10381
+DEU,Germany,Europe,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2011,2011-01-01,2.075173
+DEU,Germany,Europe,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2012,2012-01-01,2.008489
+DEU,Germany,Europe,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2013,2013-01-01,1.504723
+DEU,Germany,Europe,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2014,2014-01-01,0.906794
+DEU,Germany,Europe,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2015,2015-01-01,0.514426
+DEU,Germany,Europe,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2016,2016-01-01,0.491747
+DEU,Germany,Europe,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2017,2017-01-01,1.509495
+DEU,Germany,Europe,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2018,2018-01-01,1.732169
+DEU,Germany,Europe,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2019,2019-01-01,1.44566
+DEU,Germany,Europe,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2020,2020-01-01,0.144878
+DEU,Germany,Europe,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2021,2021-01-01,3.066667
+DEU,Germany,Europe,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2022,2022-01-01,6.872574
+DEU,Germany,Europe,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2023,2023-01-01,5.946437
+DEU,Germany,Europe,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2024,2024-01-01,2.256498
+DEU,Germany,Europe,FX.OWN.TOTL.ZS,Account ownership,% age 15+,Financial inclusion,0.2,2011,2011-01-01,98.133617
+DEU,Germany,Europe,FX.OWN.TOTL.ZS,Account ownership,% age 15+,Financial inclusion,0.2,2014,2014-01-01,98.760407
+DEU,Germany,Europe,FX.OWN.TOTL.ZS,Account ownership,% age 15+,Financial inclusion,0.2,2017,2017-01-01,99.141186
+DEU,Germany,Europe,FX.OWN.TOTL.ZS,Account ownership,% age 15+,Financial inclusion,0.2,2021,2021-01-01,99.976594
+DEU,Germany,Europe,FX.OWN.TOTL.ZS,Account ownership,% age 15+,Financial inclusion,0.2,2024,2024-01-01,98.298324
+DEU,Germany,Europe,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2010,2010-01-01,1049.317943
+DEU,Germany,Europe,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2011,2011-01-01,1471.903146
+DEU,Germany,Europe,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2012,2012-01-01,2194.90449
+DEU,Germany,Europe,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2013,2013-01-01,2601.183288
+DEU,Germany,Europe,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2014,2014-01-01,3352.786096
+DEU,Germany,Europe,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2015,2015-01-01,4297.925887
+DEU,Germany,Europe,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2016,2016-01-01,11624.960204
+DEU,Germany,Europe,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2017,2017-01-01,34181.278435
+DEU,Germany,Europe,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2018,2018-01-01,56406.620711
+DEU,Germany,Europe,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2019,2019-01-01,77970.03313
+DEU,Germany,Europe,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2020,2020-01-01,97517.56929
+DEU,Germany,Europe,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2021,2021-01-01,113297.576359
+DEU,Germany,Europe,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2022,2022-01-01,126884.076647
+DEU,Germany,Europe,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2023,2023-01-01,139972.802327
+DEU,Germany,Europe,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2024,2024-01-01,152113.844012
+DEU,Germany,Europe,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2010,2010-01-01,82.0
+DEU,Germany,Europe,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2011,2011-01-01,81.27
+DEU,Germany,Europe,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2012,2012-01-01,82.349998
+DEU,Germany,Europe,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2013,2013-01-01,84.17
+DEU,Germany,Europe,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2014,2014-01-01,86.193701
+DEU,Germany,Europe,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2015,2015-01-01,87.589799
+DEU,Germany,Europe,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2016,2016-01-01,84.165207
+DEU,Germany,Europe,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2017,2017-01-01,84.394154
+DEU,Germany,Europe,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2018,2018-01-01,87.037112
+DEU,Germany,Europe,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2019,2019-01-01,88.134517
+DEU,Germany,Europe,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2020,2020-01-01,89.812941
+DEU,Germany,Europe,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2021,2021-01-01,91.43061
+DEU,Germany,Europe,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2022,2022-01-01,91.629844
+DEU,Germany,Europe,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2023,2023-01-01,92.476376
+DEU,Germany,Europe,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2024,2024-01-01,93.499996
+DEU,Germany,Europe,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2010,2010-01-01,42396.966598
+DEU,Germany,Europe,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2011,2011-01-01,47630.976188
+DEU,Germany,Europe,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2012,2012-01-01,44718.015921
+DEU,Germany,Europe,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2013,2013-01-01,47206.835351
+DEU,Germany,Europe,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2014,2014-01-01,48959.59912
+DEU,Germany,Europe,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2015,2015-01-01,41929.754911
+DEU,Germany,Europe,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2016,2016-01-01,42948.938193
+DEU,Germany,Europe,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2017,2017-01-01,45553.93415
+DEU,Germany,Europe,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2018,2018-01-01,48916.168661
+DEU,Germany,Europe,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2019,2019-01-01,47656.19974
+DEU,Germany,Europe,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2020,2020-01-01,47394.87345
+DEU,Germany,Europe,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2021,2021-01-01,52349.245999
+DEU,Germany,Europe,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2022,2022-01-01,50506.517964
+DEU,Germany,Europe,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2023,2023-01-01,54776.766824
+DEU,Germany,Europe,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2024,2024-01-01,56103.732318
+GBR,United Kingdom,Europe,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2010,2010-01-01,100.0
+GBR,United Kingdom,Europe,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2011,2011-01-01,100.0
+GBR,United Kingdom,Europe,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2012,2012-01-01,100.0
+GBR,United Kingdom,Europe,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2013,2013-01-01,100.0
+GBR,United Kingdom,Europe,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2014,2014-01-01,100.0
+GBR,United Kingdom,Europe,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2015,2015-01-01,100.0
+GBR,United Kingdom,Europe,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2016,2016-01-01,100.0
+GBR,United Kingdom,Europe,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2017,2017-01-01,100.0
+GBR,United Kingdom,Europe,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2018,2018-01-01,100.0
+GBR,United Kingdom,Europe,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2019,2019-01-01,100.0
+GBR,United Kingdom,Europe,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2020,2020-01-01,100.0
+GBR,United Kingdom,Europe,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2021,2021-01-01,100.0
+GBR,United Kingdom,Europe,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2022,2022-01-01,100.0
+GBR,United Kingdom,Europe,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2023,2023-01-01,100.0
+GBR,United Kingdom,Europe,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2024,2024-01-01,100.0
+GBR,United Kingdom,Europe,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2010,2010-01-01,24.777959
+GBR,United Kingdom,Europe,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2011,2011-01-01,24.113195
+GBR,United Kingdom,Europe,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2012,2012-01-01,22.136707
+GBR,United Kingdom,Europe,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2013,2013-01-01,25.217741
+GBR,United Kingdom,Europe,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2010,2010-01-01,2.492655
+GBR,United Kingdom,Europe,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2011,2011-01-01,3.856112
+GBR,United Kingdom,Europe,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2012,2012-01-01,2.573235
+GBR,United Kingdom,Europe,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2013,2013-01-01,2.291667
+GBR,United Kingdom,Europe,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2014,2014-01-01,1.45112
+GBR,United Kingdom,Europe,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2015,2015-01-01,0.368047
+GBR,United Kingdom,Europe,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2016,2016-01-01,1.008417
+GBR,United Kingdom,Europe,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2017,2017-01-01,2.557756
+GBR,United Kingdom,Europe,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2018,2018-01-01,2.29284
+GBR,United Kingdom,Europe,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2019,2019-01-01,1.738105
+GBR,United Kingdom,Europe,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2020,2020-01-01,0.989487
+GBR,United Kingdom,Europe,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2021,2021-01-01,2.518371
+GBR,United Kingdom,Europe,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2022,2022-01-01,7.922049
+GBR,United Kingdom,Europe,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2023,2023-01-01,6.793967
+GBR,United Kingdom,Europe,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2024,2024-01-01,3.271573
+GBR,United Kingdom,Europe,FX.OWN.TOTL.ZS,Account ownership,% age 15+,Financial inclusion,0.2,2011,2011-01-01,97.201285
+GBR,United Kingdom,Europe,FX.OWN.TOTL.ZS,Account ownership,% age 15+,Financial inclusion,0.2,2014,2014-01-01,98.931055
+GBR,United Kingdom,Europe,FX.OWN.TOTL.ZS,Account ownership,% age 15+,Financial inclusion,0.2,2017,2017-01-01,96.366319
+GBR,United Kingdom,Europe,FX.OWN.TOTL.ZS,Account ownership,% age 15+,Financial inclusion,0.2,2021,2021-01-01,99.763274
+GBR,United Kingdom,Europe,FX.OWN.TOTL.ZS,Account ownership,% age 15+,Financial inclusion,0.2,2024,2024-01-01,99.284309
+GBR,United Kingdom,Europe,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2010,2010-01-01,1315.401967
+GBR,United Kingdom,Europe,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2011,2011-01-01,1811.953149
+GBR,United Kingdom,Europe,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2012,2012-01-01,2500.117719
+GBR,United Kingdom,Europe,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2013,2013-01-01,2832.065234
+GBR,United Kingdom,Europe,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2014,2014-01-01,3250.205048
+GBR,United Kingdom,Europe,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2015,2015-01-01,4388.23421
+GBR,United Kingdom,Europe,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2016,2016-01-01,8697.161845
+GBR,United Kingdom,Europe,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2017,2017-01-01,21226.365897
+GBR,United Kingdom,Europe,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2018,2018-01-01,27333.112073
+GBR,United Kingdom,Europe,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2019,2019-01-01,36100.993576
+GBR,United Kingdom,Europe,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2020,2020-01-01,36638.822295
+GBR,United Kingdom,Europe,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2021,2021-01-01,44117.157873
+GBR,United Kingdom,Europe,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2022,2022-01-01,44399.875806
+GBR,United Kingdom,Europe,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2023,2023-01-01,47330.954674
+GBR,United Kingdom,Europe,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2024,2024-01-01,68394.855732
+GBR,United Kingdom,Europe,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2010,2010-01-01,85.0
+GBR,United Kingdom,Europe,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2011,2011-01-01,85.379999
+GBR,United Kingdom,Europe,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2012,2012-01-01,87.479998
+GBR,United Kingdom,Europe,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2013,2013-01-01,89.8441
+GBR,United Kingdom,Europe,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2014,2014-01-01,91.613301
+GBR,United Kingdom,Europe,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2015,2015-01-01,92.0003
+GBR,United Kingdom,Europe,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2016,2016-01-01,94.775801
+GBR,United Kingdom,Europe,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2017,2017-01-01,90.42455
+GBR,United Kingdom,Europe,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2018,2018-01-01,90.692009
+GBR,United Kingdom,Europe,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2019,2019-01-01,92.516629
+GBR,United Kingdom,Europe,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2020,2020-01-01,94.818201
+GBR,United Kingdom,Europe,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2021,2021-01-01,96.196503
+GBR,United Kingdom,Europe,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2022,2022-01-01,95.465302
+GBR,United Kingdom,Europe,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2023,2023-01-01,95.447197
+GBR,United Kingdom,Europe,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2024,2024-01-01,95.472099
+GBR,United Kingdom,Europe,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2010,2010-01-01,39778.322053
+GBR,United Kingdom,Europe,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2011,2011-01-01,42295.927384
+GBR,United Kingdom,Europe,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2012,2012-01-01,42688.326373
+GBR,United Kingdom,Europe,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2013,2013-01-01,43607.663683
+GBR,United Kingdom,Europe,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2014,2014-01-01,47746.981065
+GBR,United Kingdom,Europe,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2015,2015-01-01,45256.040227
+GBR,United Kingdom,Europe,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2016,2016-01-01,41258.537429
+GBR,United Kingdom,Europe,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2017,2017-01-01,40918.052087
+GBR,United Kingdom,Europe,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2018,2018-01-01,43704.31623
+GBR,United Kingdom,Europe,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2019,2019-01-01,43160.684397
+GBR,United Kingdom,Europe,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2020,2020-01-01,40815.125536
+GBR,United Kingdom,Europe,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2021,2021-01-01,47695.649152
+GBR,United Kingdom,Europe,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2022,2022-01-01,47034.779562
+GBR,United Kingdom,Europe,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2023,2023-01-01,49919.689662
+GBR,United Kingdom,Europe,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2024,2024-01-01,53341.313109
+IND,India,Asia,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2010,2010-01-01,76.3
+IND,India,Asia,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2011,2011-01-01,79.5
+IND,India,Asia,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2012,2012-01-01,79.9
+IND,India,Asia,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2013,2013-01-01,83.1
+IND,India,Asia,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2014,2014-01-01,85.1
+IND,India,Asia,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2015,2015-01-01,88.0
+IND,India,Asia,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2016,2016-01-01,89.6
+IND,India,Asia,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2017,2017-01-01,91.8
+IND,India,Asia,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2018,2018-01-01,95.7
+IND,India,Asia,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2019,2019-01-01,95.9
+IND,India,Asia,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2020,2020-01-01,96.5
+IND,India,Asia,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2021,2021-01-01,99.6
+IND,India,Asia,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2022,2022-01-01,99.2
+IND,India,Asia,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2023,2023-01-01,99.5
+IND,India,Asia,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2024,2024-01-01,99.9
+IND,India,Asia,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2010,2010-01-01,9.996896
+IND,India,Asia,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2011,2011-01-01,10.444514
+IND,India,Asia,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2012,2012-01-01,11.102325
+IND,India,Asia,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2013,2013-01-01,11.756194
+IND,India,Asia,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2014,2014-01-01,12.761194
+IND,India,Asia,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2015,2015-01-01,13.437915
+IND,India,Asia,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2016,2016-01-01,14.101104
+IND,India,Asia,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2017,2017-01-01,14.349427
+IND,India,Asia,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2018,2018-01-01,14.280043
+IND,India,Asia,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2019,2019-01-01,14.402041
+IND,India,Asia,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2020,2020-01-01,14.546902
+IND,India,Asia,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2021,2021-01-01,14.393157
+IND,India,Asia,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2022,2022-01-01,14.267091
+IND,India,Asia,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2023,2023-01-01,14.405813
+IND,India,Asia,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2024,2024-01-01,14.620374
+IND,India,Asia,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2010,2010-01-01,11.98939
+IND,India,Asia,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2011,2011-01-01,8.911793
+IND,India,Asia,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2012,2012-01-01,9.478997
+IND,India,Asia,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2013,2013-01-01,10.017878
+IND,India,Asia,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2014,2014-01-01,6.665657
+IND,India,Asia,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2015,2015-01-01,4.906973
+IND,India,Asia,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2016,2016-01-01,4.948216
+IND,India,Asia,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2017,2017-01-01,3.328173
+IND,India,Asia,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2018,2018-01-01,3.938826
+IND,India,Asia,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2019,2019-01-01,3.729506
+IND,India,Asia,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2020,2020-01-01,6.623437
+IND,India,Asia,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2021,2021-01-01,5.131407
+IND,India,Asia,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2022,2022-01-01,6.699034
+IND,India,Asia,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2023,2023-01-01,5.649143
+IND,India,Asia,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2024,2024-01-01,4.953036
+IND,India,Asia,FX.OWN.TOTL.ZS,Account ownership,% age 15+,Financial inclusion,0.2,2011,2011-01-01,35.231839
+IND,India,Asia,FX.OWN.TOTL.ZS,Account ownership,% age 15+,Financial inclusion,0.2,2014,2014-01-01,53.14155
+IND,India,Asia,FX.OWN.TOTL.ZS,Account ownership,% age 15+,Financial inclusion,0.2,2017,2017-01-01,79.875328
+IND,India,Asia,FX.OWN.TOTL.ZS,Account ownership,% age 15+,Financial inclusion,0.2,2021,2021-01-01,77.529137
+IND,India,Asia,FX.OWN.TOTL.ZS,Account ownership,% age 15+,Financial inclusion,0.2,2024,2024-01-01,89.024822
+IND,India,Asia,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2010,2010-01-01,1.657443
+IND,India,Asia,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2011,2011-01-01,2.253365
+IND,India,Asia,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2012,2012-01-01,4.460869
+IND,India,Asia,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2013,2013-01-01,6.081047
+IND,India,Asia,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2014,2014-01-01,8.337415
+IND,India,Asia,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2015,2015-01-01,11.530661
+IND,India,Asia,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2016,2016-01-01,37.741892
+IND,India,Asia,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2017,2017-01-01,121.200385
+IND,India,Asia,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2018,2018-01-01,184.796366
+IND,India,Asia,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2019,2019-01-01,382.862055
+IND,India,Asia,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2020,2020-01-01,472.187113
+IND,India,Asia,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2021,2021-01-01,528.190456
+IND,India,Asia,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2022,2022-01-01,729.69206
+IND,India,Asia,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2023,2023-01-01,966.08259
+IND,India,Asia,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2024,2024-01-01,1212.441661
+IND,India,Asia,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2010,2010-01-01,7.5
+IND,India,Asia,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2011,2011-01-01,10.07
+IND,India,Asia,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2012,2012-01-01,11.1
+IND,India,Asia,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2013,2013-01-01,12.3
+IND,India,Asia,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2014,2014-01-01,13.5
+IND,India,Asia,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2015,2015-01-01,14.9
+IND,India,Asia,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2016,2016-01-01,16.5
+IND,India,Asia,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2017,2017-01-01,18.200001
+IND,India,Asia,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2018,2018-01-01,20.0813
+IND,India,Asia,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2019,2019-01-01,29.5235
+IND,India,Asia,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2020,2020-01-01,43.405443
+IND,India,Asia,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2021,2021-01-01,49.258099
+IND,India,Asia,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2022,2022-01-01,55.9
+IND,India,Asia,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2023,2023-01-01,60.2523
+IND,India,Asia,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2024,2024-01-01,64.943497
+IND,India,Asia,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2010,2010-01-01,1347.519391
+IND,India,Asia,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2011,2011-01-01,1445.461275
+IND,India,Asia,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2012,2012-01-01,1429.321995
+IND,India,Asia,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2013,2013-01-01,1432.843975
+IND,India,Asia,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2014,2014-01-01,1553.883961
+IND,India,Asia,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2015,2015-01-01,1583.998159
+IND,India,Asia,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2016,2016-01-01,1707.508929
+IND,India,Asia,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2017,2017-01-01,1950.104683
+IND,India,Asia,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2018,2018-01-01,1966.254552
+IND,India,Asia,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2019,2019-01-01,2041.428637
+IND,India,Asia,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2020,2020-01-01,1907.042516
+IND,India,Asia,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2021,2021-01-01,2239.613844
+IND,India,Asia,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2022,2022-01-01,2279.981457
+IND,India,Asia,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2023,2023-01-01,2434.448263
+IND,India,Asia,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2024,2024-01-01,2591.991661
+NGA,Nigeria,Africa,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2010,2010-01-01,48.0
+NGA,Nigeria,Africa,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2011,2011-01-01,55.9
+NGA,Nigeria,Africa,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2012,2012-01-01,53.0
+NGA,Nigeria,Africa,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2013,2013-01-01,55.6
+NGA,Nigeria,Africa,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2014,2014-01-01,54.2
+NGA,Nigeria,Africa,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2015,2015-01-01,52.5
+NGA,Nigeria,Africa,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2016,2016-01-01,59.3
+NGA,Nigeria,Africa,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2017,2017-01-01,54.4
+NGA,Nigeria,Africa,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2018,2018-01-01,56.5
+NGA,Nigeria,Africa,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2019,2019-01-01,55.4
+NGA,Nigeria,Africa,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2020,2020-01-01,55.4
+NGA,Nigeria,Africa,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2021,2021-01-01,59.5
+NGA,Nigeria,Africa,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2022,2022-01-01,60.5
+NGA,Nigeria,Africa,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2023,2023-01-01,61.2
+NGA,Nigeria,Africa,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2024,2024-01-01,62.5
+NGA,Nigeria,Africa,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2010,2010-01-01,6.286865
+NGA,Nigeria,Africa,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2011,2011-01-01,6.12396
+NGA,Nigeria,Africa,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2012,2012-01-01,5.547943
+NGA,Nigeria,Africa,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2013,2013-01-01,5.625059
+NGA,Nigeria,Africa,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2014,2014-01-01,5.340874
+NGA,Nigeria,Africa,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2015,2015-01-01,4.747332
+NGA,Nigeria,Africa,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2016,2016-01-01,4.514945
+NGA,Nigeria,Africa,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2017,2017-01-01,4.219548
+NGA,Nigeria,Africa,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2018,2018-01-01,4.090301
+NGA,Nigeria,Africa,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2019,2019-01-01,4.552193
+NGA,Nigeria,Africa,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2020,2020-01-01,4.23373
+NGA,Nigeria,Africa,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2021,2021-01-01,4.077549
+NGA,Nigeria,Africa,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2022,2022-01-01,3.50874
+NGA,Nigeria,Africa,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2023,2023-01-01,3.429105
+NGA,Nigeria,Africa,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2024,2024-01-01,3.280906
+NGA,Nigeria,Africa,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2010,2010-01-01,13.740052
+NGA,Nigeria,Africa,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2011,2011-01-01,10.826137
+NGA,Nigeria,Africa,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2012,2012-01-01,12.224241
+NGA,Nigeria,Africa,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2013,2013-01-01,8.495518
+NGA,Nigeria,Africa,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2014,2014-01-01,8.047411
+NGA,Nigeria,Africa,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2015,2015-01-01,9.009435
+NGA,Nigeria,Africa,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2016,2016-01-01,15.696813
+NGA,Nigeria,Africa,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2017,2017-01-01,16.502266
+NGA,Nigeria,Africa,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2018,2018-01-01,12.095107
+NGA,Nigeria,Africa,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2019,2019-01-01,11.396422
+NGA,Nigeria,Africa,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2020,2020-01-01,13.246023
+NGA,Nigeria,Africa,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2021,2021-01-01,16.952846
+NGA,Nigeria,Africa,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2022,2022-01-01,18.847188
+NGA,Nigeria,Africa,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2023,2023-01-01,24.65955
+NGA,Nigeria,Africa,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2024,2024-01-01,33.241659
+NGA,Nigeria,Africa,FX.OWN.TOTL.ZS,Account ownership,% age 15+,Financial inclusion,0.2,2011,2011-01-01,29.667538
+NGA,Nigeria,Africa,FX.OWN.TOTL.ZS,Account ownership,% age 15+,Financial inclusion,0.2,2014,2014-01-01,44.441985
+NGA,Nigeria,Africa,FX.OWN.TOTL.ZS,Account ownership,% age 15+,Financial inclusion,0.2,2017,2017-01-01,39.666859
+NGA,Nigeria,Africa,FX.OWN.TOTL.ZS,Account ownership,% age 15+,Financial inclusion,0.2,2021,2021-01-01,45.316633
+NGA,Nigeria,Africa,FX.OWN.TOTL.ZS,Account ownership,% age 15+,Financial inclusion,0.2,2024,2024-01-01,63.261351
+NGA,Nigeria,Africa,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2010,2010-01-01,0.612087
+NGA,Nigeria,Africa,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2011,2011-01-01,0.904425
+NGA,Nigeria,Africa,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2012,2012-01-01,1.645851
+NGA,Nigeria,Africa,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2013,2013-01-01,2.109921
+NGA,Nigeria,Africa,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2014,2014-01-01,2.840284
+NGA,Nigeria,Africa,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2015,2015-01-01,3.372285
+NGA,Nigeria,Africa,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2016,2016-01-01,45.097386
+NGA,Nigeria,Africa,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2017,2017-01-01,212.374669
+NGA,Nigeria,Africa,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2018,2018-01-01,176.062356
+NGA,Nigeria,Africa,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2019,2019-01-01,71.775803
+NGA,Nigeria,Africa,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2020,2020-01-01,71.22557
+NGA,Nigeria,Africa,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2021,2021-01-01,61.547815
+NGA,Nigeria,Africa,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2022,2022-01-01,47.093694
+NGA,Nigeria,Africa,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2023,2023-01-01,47.598999
+NGA,Nigeria,Africa,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2024,2024-01-01,98.362779
+NGA,Nigeria,Africa,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2010,2010-01-01,11.5
+NGA,Nigeria,Africa,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2011,2011-01-01,13.8
+NGA,Nigeria,Africa,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2012,2012-01-01,16.1
+NGA,Nigeria,Africa,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2013,2013-01-01,19.1
+NGA,Nigeria,Africa,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2014,2014-01-01,21.0
+NGA,Nigeria,Africa,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2015,2015-01-01,22.5142
+NGA,Nigeria,Africa,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2016,2016-01-01,24.137501
+NGA,Nigeria,Africa,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2017,2017-01-01,25.877899
+NGA,Nigeria,Africa,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2018,2018-01-01,27.7437
+NGA,Nigeria,Africa,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2019,2019-01-01,29.744101
+NGA,Nigeria,Africa,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2020,2020-01-01,31.8888
+NGA,Nigeria,Africa,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2021,2021-01-01,35.5098
+NGA,Nigeria,Africa,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2022,2022-01-01,39.147202
+NGA,Nigeria,Africa,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2023,2023-01-01,40.063999
+NGA,Nigeria,Africa,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2024,2024-01-01,41.211399
+NGA,Nigeria,Africa,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2010,2010-01-01,2202.25673
+NGA,Nigeria,Africa,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2011,2011-01-01,2418.41317
+NGA,Nigeria,Africa,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2012,2012-01-01,2633.197347
+NGA,Nigeria,Africa,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2013,2013-01-01,2872.790834
+NGA,Nigeria,Africa,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2014,2014-01-01,3088.721313
+NGA,Nigeria,Africa,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2015,2015-01-01,2585.733607
+NGA,Nigeria,Africa,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2016,2016-01-01,2070.412734
+NGA,Nigeria,Africa,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2017,2017-01-01,1876.340271
+NGA,Nigeria,Africa,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2018,2018-01-01,2057.879446
+NGA,Nigeria,Africa,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2019,2019-01-01,3189.812865
+NGA,Nigeria,Africa,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2020,2020-01-01,2797.184581
+NGA,Nigeria,Africa,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2021,2021-01-01,2787.487792
+NGA,Nigeria,Africa,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2022,2022-01-01,2899.160475
+NGA,Nigeria,Africa,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2023,2023-01-01,2138.763837
+NGA,Nigeria,Africa,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2024,2024-01-01,1084.160418
+SWE,Sweden,Europe,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2010,2010-01-01,100.0
+SWE,Sweden,Europe,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2011,2011-01-01,100.0
+SWE,Sweden,Europe,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2012,2012-01-01,100.0
+SWE,Sweden,Europe,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2013,2013-01-01,100.0
+SWE,Sweden,Europe,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2014,2014-01-01,100.0
+SWE,Sweden,Europe,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2015,2015-01-01,100.0
+SWE,Sweden,Europe,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2016,2016-01-01,100.0
+SWE,Sweden,Europe,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2017,2017-01-01,100.0
+SWE,Sweden,Europe,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2018,2018-01-01,100.0
+SWE,Sweden,Europe,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2019,2019-01-01,100.0
+SWE,Sweden,Europe,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2020,2020-01-01,100.0
+SWE,Sweden,Europe,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2021,2021-01-01,100.0
+SWE,Sweden,Europe,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2022,2022-01-01,100.0
+SWE,Sweden,Europe,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2023,2023-01-01,100.0
+SWE,Sweden,Europe,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2024,2024-01-01,100.0
+SWE,Sweden,Europe,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2010,2010-01-01,22.529267
+SWE,Sweden,Europe,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2011,2011-01-01,21.740784
+SWE,Sweden,Europe,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2012,2012-01-01,21.852413
+SWE,Sweden,Europe,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2013,2013-01-01,21.577044
+SWE,Sweden,Europe,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2014,2014-01-01,21.127746
+SWE,Sweden,Europe,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2015,2015-01-01,19.334195
+SWE,Sweden,Europe,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2016,2016-01-01,17.570786
+SWE,Sweden,Europe,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2017,2017-01-01,16.207964
+SWE,Sweden,Europe,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2018,2018-01-01,14.9378
+SWE,Sweden,Europe,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2019,2019-01-01,14.293081
+SWE,Sweden,Europe,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2020,2020-01-01,13.819151
+SWE,Sweden,Europe,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2021,2021-01-01,11.413704
+SWE,Sweden,Europe,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2022,2022-01-01,10.586044
+SWE,Sweden,Europe,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2023,2023-01-01,10.517157
+SWE,Sweden,Europe,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2024,2024-01-01,10.165982
+SWE,Sweden,Europe,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2010,2010-01-01,1.159971
+SWE,Sweden,Europe,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2011,2011-01-01,2.959686
+SWE,Sweden,Europe,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2012,2012-01-01,0.888989
+SWE,Sweden,Europe,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2013,2013-01-01,-0.04633
+SWE,Sweden,Europe,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2014,2014-01-01,-0.178274
+SWE,Sweden,Europe,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2015,2015-01-01,-0.046434
+SWE,Sweden,Europe,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2016,2016-01-01,0.98182
+SWE,Sweden,Europe,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2017,2017-01-01,1.799459
+SWE,Sweden,Europe,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2018,2018-01-01,1.950151
+SWE,Sweden,Europe,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2019,2019-01-01,1.784131
+SWE,Sweden,Europe,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2020,2020-01-01,0.498304
+SWE,Sweden,Europe,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2021,2021-01-01,2.164167
+SWE,Sweden,Europe,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2022,2022-01-01,8.368883
+SWE,Sweden,Europe,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2023,2023-01-01,8.546783
+SWE,Sweden,Europe,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2024,2024-01-01,2.836796
+SWE,Sweden,Europe,FX.OWN.TOTL.ZS,Account ownership,% age 15+,Financial inclusion,0.2,2011,2011-01-01,98.99195
+SWE,Sweden,Europe,FX.OWN.TOTL.ZS,Account ownership,% age 15+,Financial inclusion,0.2,2014,2014-01-01,99.719919
+SWE,Sweden,Europe,FX.OWN.TOTL.ZS,Account ownership,% age 15+,Financial inclusion,0.2,2017,2017-01-01,99.742212
+SWE,Sweden,Europe,FX.OWN.TOTL.ZS,Account ownership,% age 15+,Financial inclusion,0.2,2021,2021-01-01,99.688765
+SWE,Sweden,Europe,FX.OWN.TOTL.ZS,Account ownership,% age 15+,Financial inclusion,0.2,2024,2024-01-01,98.565495
+SWE,Sweden,Europe,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2010,2010-01-01,1201.199472
+SWE,Sweden,Europe,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2011,2011-01-01,1711.676941
+SWE,Sweden,Europe,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2012,2012-01-01,2392.489254
+SWE,Sweden,Europe,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2013,2013-01-01,2690.518781
+SWE,Sweden,Europe,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2014,2014-01-01,3148.788535
+SWE,Sweden,Europe,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2015,2015-01-01,4207.900534
+SWE,Sweden,Europe,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2016,2016-01-01,6205.932933
+SWE,Sweden,Europe,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2017,2017-01-01,13619.120399
+SWE,Sweden,Europe,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2018,2018-01-01,18608.453837
+SWE,Sweden,Europe,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2019,2019-01-01,25688.287068
+SWE,Sweden,Europe,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2020,2020-01-01,32739.740079
+SWE,Sweden,Europe,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2021,2021-01-01,38601.506882
+SWE,Sweden,Europe,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2022,2022-01-01,45805.445077
+SWE,Sweden,Europe,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2023,2023-01-01,52996.346461
+SWE,Sweden,Europe,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2024,2024-01-01,55097.259537
+SWE,Sweden,Europe,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2010,2010-01-01,90.0
+SWE,Sweden,Europe,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2011,2011-01-01,92.769986
+SWE,Sweden,Europe,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2012,2012-01-01,93.179988
+SWE,Sweden,Europe,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2013,2013-01-01,94.7836
+SWE,Sweden,Europe,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2014,2014-01-01,92.523607
+SWE,Sweden,Europe,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2015,2015-01-01,90.610197
+SWE,Sweden,Europe,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2016,2016-01-01,89.650948
+SWE,Sweden,Europe,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2017,2017-01-01,93.006267
+SWE,Sweden,Europe,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2018,2018-01-01,89.246963
+SWE,Sweden,Europe,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2019,2019-01-01,94.493443
+SWE,Sweden,Europe,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2020,2020-01-01,94.539431
+SWE,Sweden,Europe,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2021,2021-01-01,94.670316
+SWE,Sweden,Europe,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2022,2022-01-01,95.009703
+SWE,Sweden,Europe,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2023,2023-01-01,95.703275
+SWE,Sweden,Europe,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2024,2024-01-01,95.529304
+SWE,Sweden,Europe,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2010,2010-01-01,52542.575909
+SWE,Sweden,Europe,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2011,2011-01-01,60379.48146
+SWE,Sweden,Europe,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2012,2012-01-01,57749.561542
+SWE,Sweden,Europe,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2013,2013-01-01,60843.98888
+SWE,Sweden,Europe,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2014,2014-01-01,59583.458449
+SWE,Sweden,Europe,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2015,2015-01-01,51188.165212
+SWE,Sweden,Europe,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2016,2016-01-01,51703.508833
+SWE,Sweden,Europe,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2017,2017-01-01,53210.223332
+SWE,Sweden,Europe,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2018,2018-01-01,54018.455439
+SWE,Sweden,Europe,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2019,2019-01-01,51648.989282
+SWE,Sweden,Europe,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2020,2020-01-01,52568.572698
+SWE,Sweden,Europe,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2021,2021-01-01,60647.541637
+SWE,Sweden,Europe,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2022,2022-01-01,54836.890724
+SWE,Sweden,Europe,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2023,2023-01-01,54950.283473
+SWE,Sweden,Europe,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2024,2024-01-01,57222.710057
+USA,United States,North America,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2010,2010-01-01,100.0
+USA,United States,North America,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2011,2011-01-01,100.0
+USA,United States,North America,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2012,2012-01-01,100.0
+USA,United States,North America,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2013,2013-01-01,100.0
+USA,United States,North America,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2014,2014-01-01,100.0
+USA,United States,North America,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2015,2015-01-01,100.0
+USA,United States,North America,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2016,2016-01-01,100.0
+USA,United States,North America,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2017,2017-01-01,100.0
+USA,United States,North America,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2018,2018-01-01,100.0
+USA,United States,North America,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2019,2019-01-01,100.0
+USA,United States,North America,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2020,2020-01-01,100.0
+USA,United States,North America,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2021,2021-01-01,100.0
+USA,United States,North America,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2022,2022-01-01,100.0
+USA,United States,North America,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2023,2023-01-01,100.0
+USA,United States,North America,EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15,2024,2024-01-01,100.0
+USA,United States,North America,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2010,2010-01-01,35.189622
+USA,United States,North America,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2011,2011-01-01,34.936168
+USA,United States,North America,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2012,2012-01-01,34.709902
+USA,United States,North America,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2013,2013-01-01,33.486098
+USA,United States,North America,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2014,2014-01-01,32.286239
+USA,United States,North America,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2015,2015-01-01,32.576778
+USA,United States,North America,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2016,2016-01-01,31.991388
+USA,United States,North America,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2017,2017-01-01,31.100381
+USA,United States,North America,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2018,2018-01-01,30.752917
+USA,United States,North America,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2019,2019-01-01,30.302896
+USA,United States,North America,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2020,2020-01-01,29.507252
+USA,United States,North America,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2021,2021-01-01,28.207392
+USA,United States,North America,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2022,2022-01-01,27.110828
+USA,United States,North America,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2023,2023-01-01,26.457918
+USA,United States,North America,FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1,2024,2024-01-01,25.729388
+USA,United States,North America,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2010,2010-01-01,1.640043
+USA,United States,North America,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2011,2011-01-01,3.156842
+USA,United States,North America,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2012,2012-01-01,2.069337
+USA,United States,North America,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2013,2013-01-01,1.464833
+USA,United States,North America,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2014,2014-01-01,1.622223
+USA,United States,North America,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2015,2015-01-01,0.118627
+USA,United States,North America,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2016,2016-01-01,1.261583
+USA,United States,North America,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2017,2017-01-01,2.13011
+USA,United States,North America,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2018,2018-01-01,2.442583
+USA,United States,North America,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2019,2019-01-01,1.81221
+USA,United States,North America,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2020,2020-01-01,1.233584
+USA,United States,North America,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2021,2021-01-01,4.697859
+USA,United States,North America,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2022,2022-01-01,8.0028
+USA,United States,North America,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2023,2023-01-01,4.116338
+USA,United States,North America,FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1,2024,2024-01-01,2.949525
+USA,United States,North America,FX.OWN.TOTL.ZS,Account ownership,% age 15+,Financial inclusion,0.2,2011,2011-01-01,87.957866
+USA,United States,North America,FX.OWN.TOTL.ZS,Account ownership,% age 15+,Financial inclusion,0.2,2014,2014-01-01,93.583801
+USA,United States,North America,FX.OWN.TOTL.ZS,Account ownership,% age 15+,Financial inclusion,0.2,2017,2017-01-01,93.122184
+USA,United States,North America,FX.OWN.TOTL.ZS,Account ownership,% age 15+,Financial inclusion,0.2,2021,2021-01-01,94.95323
+USA,United States,North America,FX.OWN.TOTL.ZS,Account ownership,% age 15+,Financial inclusion,0.2,2024,2024-01-01,97.023098
+USA,United States,North America,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2010,2010-01-01,2481.305835
+USA,United States,North America,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2011,2011-01-01,2983.814162
+USA,United States,North America,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2012,2012-01-01,3836.057951
+USA,United States,North America,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2013,2013-01-01,4294.073707
+USA,United States,North America,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2014,2014-01-01,5115.546833
+USA,United States,North America,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2015,2015-01-01,6337.610842
+USA,United States,North America,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2016,2016-01-01,11389.915085
+USA,United States,North America,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2017,2017-01-01,30199.95716
+USA,United States,North America,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2018,2018-01-01,65494.87628
+USA,United States,North America,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2019,2019-01-01,123268.083125
+USA,United States,North America,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2020,2020-01-01,140775.610443
+USA,United States,North America,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2021,2021-01-01,156949.241031
+USA,United States,North America,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2022,2022-01-01,180224.392543
+USA,United States,North America,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2023,2023-01-01,186721.281913
+USA,United States,North America,IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2,2024,2024-01-01,196616.10132
+USA,United States,North America,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2010,2010-01-01,71.69
+USA,United States,North America,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2011,2011-01-01,69.729461
+USA,United States,North America,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2012,2012-01-01,74.7
+USA,United States,North America,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2013,2013-01-01,71.4
+USA,United States,North America,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2014,2014-01-01,73.0
+USA,United States,North America,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2015,2015-01-01,74.554202
+USA,United States,North America,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2016,2016-01-01,85.544421
+USA,United States,North America,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2017,2017-01-01,87.274889
+USA,United States,North America,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2018,2018-01-01,88.498903
+USA,United States,North America,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2019,2019-01-01,89.430285
+USA,United States,North America,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2020,2020-01-01,90.344704
+USA,United States,North America,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2021,2021-01-01,91.268402
+USA,United States,North America,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2022,2022-01-01,92.7285
+USA,United States,North America,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2023,2023-01-01,93.525597
+USA,United States,North America,IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25,2024,2024-01-01,94.693802
+USA,United States,North America,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2010,2010-01-01,48642.631209
+USA,United States,North America,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2011,2011-01-01,50024.881232
+USA,United States,North America,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2012,2012-01-01,51708.394061
+USA,United States,North America,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2013,2013-01-01,53297.38629
+USA,United States,North America,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2014,2014-01-01,55153.394018
+USA,United States,North America,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2015,2015-01-01,56849.469792
+USA,United States,North America,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2016,2016-01-01,57976.628204
+USA,United States,North America,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2017,2017-01-01,60047.719073
+USA,United States,North America,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2018,2018-01-01,62875.666138
+USA,United States,North America,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2019,2019-01-01,65227.956591
+USA,United States,North America,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2020,2020-01-01,64465.297142
+USA,United States,North America,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2021,2021-01-01,71441.231981
+USA,United States,North America,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2022,2022-01-01,78008.689581
+USA,United States,North America,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2023,2023-01-01,82586.784771
+USA,United States,North America,NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0,2024,2024-01-01,86169.664158

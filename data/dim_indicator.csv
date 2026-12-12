@@ -1,0 +1,8 @@
+IndicatorCode,IndicatorName,Unit,Category,ReadinessWeight
+IT.NET.USER.ZS,Individuals using the Internet,% of population,Digital access,0.25
+IT.NET.SECR.P6,Secure Internet servers,per 1 million people,Digital infrastructure,0.2
+EG.ELC.ACCS.ZS,Access to electricity,% of population,Infrastructure,0.15
+FB.CBK.BRCH.P5,Commercial bank branches,"per 100,000 adults",Financial access,0.1
+FX.OWN.TOTL.ZS,Account ownership,% age 15+,Financial inclusion,0.2
+FP.CPI.TOTL.ZG,"Inflation, consumer prices",annual %,Macro stability,0.1
+NY.GDP.PCAP.CD,GDP per capita,current US$,Economic capacity,0.0

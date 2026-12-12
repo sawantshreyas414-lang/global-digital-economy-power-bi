@@ -1,0 +1,43 @@
+trigger:
+  branches:
+    include: [main]
+
+pr:
+  branches:
+    include: [main]
+
+pool:
+  vmImage: ubuntu-latest
+
+stages:
+  - stage: Validate
+    displayName: Validate data and BI source
+    jobs:
+      - job: QualityChecks
+        steps:
+          - task: UsePythonVersion@0
+            inputs:
+              versionSpec: '3.11'
+          - script: python tests/validate_data.py
+            displayName: Run data-quality tests
+          - script: |
+              test -s model/measures.dax
+              test -s model/validation_queries.dax
+              test -s Global_Digital_Economy_Analytics_Advanced.pbix
+            displayName: Validate DAX source files
+          - task: PublishPipelineArtifact@1
+            inputs:
+              targetPath: .
+              artifact: digital-economy-power-bi
+
+  - stage: ReleaseCandidate
+    displayName: Create release candidate
+    dependsOn: Validate
+    condition: and(succeeded(), eq(variables['Build.SourceBranch'], 'refs/heads/main'))
+    jobs:
+      - job: Package
+        steps:
+          - download: current
+            artifact: digital-economy-power-bi
+          - script: echo "Validated Power BI release candidate $(Build.BuildNumber)"
+            displayName: Record release candidate

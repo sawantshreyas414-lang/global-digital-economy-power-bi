@@ -1,0 +1,35 @@
+-- Query 1: latest digital-opportunity score and rank by country
+EVALUATE
+SUMMARIZECOLUMNS (
+    DimCountry[CountryName],
+    "Digital Opportunity Score", [Digital Opportunity Score],
+    "Rank", [Opportunity Rank],
+    "Band", [Market Maturity Band],
+    "Coverage", [Data Coverage %]
+)
+ORDER BY [Rank]
+
+-- Query 2: validate internet-use trend and year-on-year movement
+EVALUATE
+CALCULATETABLE (
+    SUMMARIZECOLUMNS (
+        DimCountry[CountryName],
+        DimDate[Year],
+        "Internet use", [Indicator Value]
+    ),
+    DimIndicator[IndicatorCode] = "IT.NET.USER.ZS",
+    DimDate[Year] >= 2019
+)
+ORDER BY DimCountry[CountryName], DimDate[Year]
+
+-- Query 3: exception report for low data coverage
+EVALUATE
+FILTER (
+    SUMMARIZECOLUMNS (
+        DimCountry[CountryName],
+        DimIndicator[IndicatorName],
+        "Coverage", [Data Coverage %]
+    ),
+    [Coverage] < 0.75
+)
+ORDER BY [Coverage]

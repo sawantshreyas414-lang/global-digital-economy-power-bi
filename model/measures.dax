@@ -1,0 +1,67 @@
+// Core measures
+Indicator Value = SUM ( FactIndicator[Value] )
+
+Latest Available Year =
+MAXX (
+    FILTER ( ALL ( DimDate[Year] ), NOT ISBLANK ( CALCULATE ( [Indicator Value] ) ) ),
+    DimDate[Year]
+)
+
+Latest Value =
+VAR LatestYear = [Latest Available Year]
+RETURN CALCULATE ( [Indicator Value], DimDate[Year] = LatestYear )
+
+Previous Year Value =
+VAR LatestYear = [Latest Available Year]
+RETURN CALCULATE ( [Indicator Value], DimDate[Year] = LatestYear - 1 )
+
+YoY Change = [Latest Value] - [Previous Year Value]
+
+YoY Change % = DIVIDE ( [YoY Change], [Previous Year Value] )
+
+Five Year CAGR % =
+VAR EndYear = [Latest Available Year]
+VAR EndValue = [Latest Value]
+VAR StartValue = CALCULATE ( [Indicator Value], DimDate[Year] = EndYear - 5 )
+RETURN IF ( StartValue > 0, POWER ( DIVIDE ( EndValue, StartValue ), 1 / 5 ) - 1 )
+
+Country Rank =
+RANKX ( ALLSELECTED ( DimCountry[CountryName] ), [Latest Value],, DESC, DENSE )
+
+Selected Country Share % =
+DIVIDE (
+    [Latest Value],
+    CALCULATE ( [Latest Value], REMOVEFILTERS ( DimCountry[CountryName] ) )
+)
+
+// Index each component from 0 to 100 within the selected countries.
+Normalised Component Score =
+VAR CurrentValue = [Latest Value]
+VAR MinimumValue = MINX ( ALLSELECTED ( DimCountry[CountryName] ), [Latest Value] )
+VAR MaximumValue = MAXX ( ALLSELECTED ( DimCountry[CountryName] ), [Latest Value] )
+VAR Indicator = SELECTEDVALUE ( DimIndicator[IndicatorCode] )
+VAR StandardScore = 100 * DIVIDE ( CurrentValue - MinimumValue, MaximumValue - MinimumValue )
+RETURN IF ( Indicator = "FP.CPI.TOTL.ZG", 100 - StandardScore, StandardScore )
+
+Digital Opportunity Score =
+SUMX (
+    FILTER ( ALLSELECTED ( DimIndicator ), DimIndicator[ReadinessWeight] > 0 ),
+    CALCULATE ( [Normalised Component Score] ) * DimIndicator[ReadinessWeight]
+)
+
+Opportunity Rank =
+RANKX ( ALLSELECTED ( DimCountry[CountryName] ), [Digital Opportunity Score],, DESC, DENSE )
+
+Market Maturity Band =
+SWITCH (
+    TRUE (),
+    [Digital Opportunity Score] >= 75, "Leading",
+    [Digital Opportunity Score] >= 50, "Developing",
+    [Digital Opportunity Score] >= 25, "Emerging",
+    "Early stage"
+)
+
+Data Coverage % =
+VAR Expected = DISTINCTCOUNT ( DimIndicator[IndicatorCode] ) * DISTINCTCOUNT ( DimDate[Year] )
+VAR Actual = COUNTROWS ( FactIndicator )
+RETURN DIVIDE ( Actual, Expected )

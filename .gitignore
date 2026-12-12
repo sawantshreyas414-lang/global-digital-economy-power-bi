@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.idea/
+.vscode/
+
+# The advanced three-page report is the portfolio deliverable.
+Global_Digital_Economy_Analytics.pbix
